@@ -3,7 +3,7 @@
 Convert decimal degrees to degrees-minutes-seconds and back. One file, no dependencies.
 
 ```sh
-npm install nidabatoolsheikh/latlng-dms
+npm install github:nidabatoolsheikh/latlng-dms
 ```
 
 ```js
