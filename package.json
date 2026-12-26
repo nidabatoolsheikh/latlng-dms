@@ -1,0 +1,27 @@
+{
+  "name": "latlng-dms",
+  "version": "1.0.0",
+  "description": "Convert decimal degrees to degrees-minutes-seconds and back.",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "gis",
+    "geo",
+    "geojson",
+    "maps",
+    "dms",
+    "coordinates",
+    "latitude",
+    "longitude"
+  ],
+  "author": "nidabatoolsheikh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nidabatoolsheikh/latlng-dms.git"
+  },
+  "homepage": "https://github.com/nidabatoolsheikh/latlng-dms#readme",
+  "bugs": "https://github.com/nidabatoolsheikh/latlng-dms/issues"
+}
